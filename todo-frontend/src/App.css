@@ -1,0 +1,321 @@
+/* =========================
+   COLOR THEME
+========================= */
+
+:root {
+  --primary-blue: #2563eb;
+  --dark-blue: #1e3a8a;
+  --light-blue: #dbeafe;
+  --very-light-blue: #eff6ff;
+
+  --white: #ffffff;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+
+  --border: #bfdbfe;
+  --danger: #dc2626;
+}
+
+
+/* =========================
+   PAGE BACKGROUND
+========================= */
+
+body {
+  margin: 0;
+  background-color: var(--very-light-blue);
+  color: var(--text-dark);
+  font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   MAIN APP
+========================= */
+
+.app {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--dark-blue);
+}
+
+
+/* =========================
+   ADD / UPDATE TODO FORM
+========================= */
+
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  max-width: 450px;
+  margin: 0 auto 30px;
+}
+
+
+/* =========================
+   FORM INPUTS
+========================= */
+
+.todo-form input,
+.todo-form textarea {
+  padding: 12px;
+
+  font-size: 16px;
+  font-family: inherit;
+
+  background-color: var(--white);
+  color: var(--text-dark);
+
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+
+/* =========================
+   DESCRIPTION TEXTAREA
+========================= */
+
+.todo-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+
+/* =========================
+   INPUT FOCUS
+========================= */
+
+.todo-form input:focus,
+.todo-form textarea:focus,
+.search-box input:focus {
+  outline: 2px solid var(--primary-blue);
+}
+
+
+/* =========================
+   ADD / UPDATE BUTTON
+========================= */
+
+.todo-form button {
+  align-self: flex-end;
+
+  padding: 9px 16px;
+
+  background-color: var(--primary-blue);
+  color: var(--white);
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   SEARCH SECTION
+========================= */
+
+.search-box {
+  max-width: 450px;
+  margin: 0 auto 30px;
+
+  display: flex;
+  gap: 10px;
+}
+
+
+/* =========================
+   SEARCH INPUT
+========================= */
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+
+  font-size: 16px;
+
+  background-color: var(--white);
+  color: var(--text-dark);
+
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+
+/* =========================
+   SEARCH BUTTON
+========================= */
+
+.search-box button {
+  padding: 10px 16px;
+
+  background-color: var(--primary-blue);
+  color: var(--white);
+
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   TODO LIST - 2 COLUMN GRID
+========================= */
+
+.todo-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 15px;
+
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+/* =========================
+   TODO ITEM / CARD
+========================= */
+
+.todo-item {
+  padding: 15px;
+
+  background-color: var(--white);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  box-sizing: border-box;
+}
+
+/* =========================
+   COMPLETED TODO CARD
+========================= */
+
+.todo-item.completed {
+  background-color: #bfdbfe;
+}
+/* =========================
+   TODO TITLE
+========================= */
+
+.todo-item h3 {
+  margin: 8px 0;
+  color: var(--dark-blue);
+}
+
+
+/* =========================
+   TODO DESCRIPTION
+========================= */
+
+.todo-item p {
+  margin: 8px 0 15px;
+  color: var(--text-light);
+}
+
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   EDIT / DELETE BUTTONS
+========================= */
+
+.todo-item button {
+  padding: 7px 14px;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   EDIT BUTTON
+========================= */
+
+.todo-item button:first-of-type {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.todo-item button:last-of-type {
+  background-color: var(--danger);
+  color: var(--white);
+}
+
+
+/* =========================
+   SMALL HOVER EFFECT
+========================= */
+
+.todo-item button:hover,
+.todo-form button:hover,
+.search-box button:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+   TODO HEADER - CHECKBOX + TITLE
+========================= */
+
+.todo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo-header h3 {
+  margin: 0;
+}
+
+/* =========================
+   TODO ACTION BUTTONS LAYOUT
+========================= */
+
+.todo-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .todo-list {
+    grid-template-columns: 1fr;
+  }
+}
